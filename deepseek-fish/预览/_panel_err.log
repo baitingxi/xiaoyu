@@ -1,0 +1,12 @@
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\python3\Lib\tkinter\__init__.py", line 862, in callit
+    func(*args)
+    ~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\tools\_panel.py", line 35, in dump
+    print("moved_to_bottom=%s" % (cv.yview(),))
+                                  ^^
+NameError: name 'cv' is not defined

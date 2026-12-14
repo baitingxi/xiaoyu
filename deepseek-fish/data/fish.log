@@ -1,0 +1,629 @@
+[2026-12-13 16:13:32] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 16:13:52] 代理启动失败：[WinError 10048] 通常每个套接字地址(协议/网络地址/端口)只允许使用一次。
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:57] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:13:58] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:14:21] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 249, in _drag
+    self._moved += abs(nx - self._last_x) if hasattr(self, "_last_x") else 0
+                       ~~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'int' and 'NoneType'
+
+[2026-12-13 16:15:00] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 16:19:18] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 16:46:37] 界面异常：Traceback (most recent call last):
+  File "D:\python3\Lib\tkinter\__init__.py", line 2074, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\python3\Lib\tkinter\__init__.py", line 862, in callit
+    func(*args)
+    ~~~~^^^^^^^
+  File "C:\Users\zzzy2\DoubaoWork\chats\2026-12-13\new-chat\deepseek-fish\ui.py", line 229, in _tick
+    self.cv.coords(b["id"], b["x"], b["y"])
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\python3\Lib\tkinter\__init__.py", line 2972, in coords
+    self.tk.call((self._w, 'coords') + args))]
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: wrong # coordinates: expected 0 or 4, got 2
+
+[2026-12-13 16:53:50] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 16:55:02] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:12:37] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:24:05] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:33:28] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:35:48] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:38:39] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:39:28] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:40:07] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:40:47] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:46:01] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:46:57] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:46:59] 分层窗口 (True, '0x000000', 255, 3)（期望颜色键 0x000000，flags=3 表示颜色键+透明度都生效）
+[2026-12-13 17:47:03] 分层窗口 (True, '0x000000', 255, 3)（期望颜色键 0x000000，flags=3 表示颜色键+透明度都生效）
+[2026-12-13 17:47:58] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:48:00] 分层窗口 (True, '0x000000', 255, 3)（期望颜色键 0x000000，flags=3 表示颜色键+透明度都生效）
+[2026-12-13 17:55:14] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 17:55:16] 分层窗口 (True, '0x010101', 255, 1)（期望颜色键 0x000000，flags=3 表示颜色键+透明度都生效）
+[2026-12-13 18:00:29] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:00:31] 分层窗口 (True, '0x010101', 255, 1)（期望颜色键 0x000000，flags=3 表示颜色键+透明度都生效）
+[2026-12-13 18:11:19] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:14:27] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:18:07] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:24:17] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:26:51] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 18:30:56] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 21:13:50] 已重载配置：upstream=https://api.deepseek.com inject_usage=True
+[2026-12-13 21:21:54] DPI 感知=True 缩放=1.50
+[2026-12-13 21:21:55] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 21:26:09] DPI 感知=True 缩放=1.50
+[2026-12-13 21:26:10] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 21:55:26] DPI 感知=True 缩放=1.50
+[2026-12-13 21:55:26] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:13:47] DPI 感知=True 缩放=1.50
+[2026-12-13 22:13:48] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:18:59] DPI 感知=True 缩放=1.50
+[2026-12-13 22:19:00] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:32:45] DPI 感知=True 缩放=1.50
+[2026-12-13 22:32:45] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:39:28] DPI 感知=True 缩放=1.50
+[2026-12-13 22:39:29] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:39:56] DPI 感知=True 缩放=1.50
+[2026-12-13 22:39:56] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:40:22] DPI 感知=True 缩放=1.50
+[2026-12-13 22:40:23] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:41:55] DPI 感知=True 缩放=1.50
+[2026-12-13 22:41:55] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 22:56:34] DPI 感知=True 缩放=1.50
+[2026-12-13 22:56:35] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:08:06] 已重载配置：upstream=https://api.deepseek.com inject_usage=True
+[2026-12-13 23:08:35] 小鱼退出
+[2026-12-13 23:09:34] DPI 感知=True 缩放=1.50
+[2026-12-13 23:09:35] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:19:19] DPI 感知=True 缩放=1.50
+[2026-12-13 23:19:20] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:33:11] DPI 感知=True 缩放=1.50
+[2026-12-13 23:33:12] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:36:05] DPI 感知=True 缩放=1.50
+[2026-12-13 23:36:06] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:43:40] DPI 感知=True 缩放=1.50
+[2026-12-13 23:43:41] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:52:58] DPI 感知=True 缩放=1.50
+[2026-12-13 23:52:59] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-13 23:57:32] DPI 感知=True 缩放=1.50
+[2026-12-13 23:57:33] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-14 00:05:09] DPI 感知=True 缩放=1.50
+[2026-12-14 00:05:10] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-14 00:05:44] 外部花费 +0.0030（余额掉 0.0050，代理记账 0.0020）
+[2026-12-14 00:05:44] 外部花费 +0.0010（余额掉 0.0010，代理记账 0.0000）
+[2026-12-14 00:05:55] 外部花费 +0.0030（余额掉 0.0050，代理记账 0.0020）
+[2026-12-14 00:05:55] 外部花费 +0.0010（余额掉 0.0010，代理记账 0.0000）
+[2026-12-14 00:06:16] DPI 感知=True 缩放=1.50
+[2026-12-14 00:06:17] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-14 00:18:18] DPI 感知=True 缩放=1.50
+[2026-12-14 00:18:20] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-14 00:26:58] DPI 感知=True 缩放=1.50
+[2026-12-14 00:26:59] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com
+[2026-12-14 00:39:03] DPI 感知=True 缩放=1.50
+[2026-12-14 00:39:04] 代理已启动 http://127.0.0.1:8977 -> https://api.deepseek.com

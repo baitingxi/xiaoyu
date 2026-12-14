@@ -1,0 +1,7 @@
+frames=['fish', 'fish_L', 'fish_sq1', 'fish_sq2', 'fish_st1', 'fish_st2']
+fish_img=240x240
+size=160 disp=240 W=510 H=435
+items=(1, 2)
+fish_item=2 cfg=pyimage1
+root_geom=510x435+900+500
+raise: None

@@ -1,0 +1,26 @@
+{
+  "listen_port": 8977,
+  "upstream": "https://api.deepseek.com",
+  "balance_refresh_seconds": 30,
+  "inject_stream_usage": true,
+  "position": [
+    2010,
+    1105
+  ],
+  "opacity": 1.0,
+  "fish_size": 160,
+  "anchor": "br",
+  "offset_x": 40,
+  "offset_y": 60,
+  "show_balance": true,
+  "chatter": true,
+  "topmost": true,
+  "autostart": true,
+  "gravity": 1.0,
+  "elasticity": 0.35,
+  "action_freq": 1.0,
+  "persona": "摸摸头，今天也来了\n我在呢，别一个人硬撑\n尾巴甩甩，等你叫我\n你敲键盘的样子好认真\n靠过来一点，我给你暖手\n一整天没被摸，有点委屈\n哼，才没有一直偷看你\n我是一条有底线的鱼\n别卷了，都卷到海里来了\n你的代码比我游得还快\n我尾巴摇得比风扇还勤\n再忙也要记得喝水呀",
+  "dpi_scale": 1.5,
+  "recharge_total": 1.0,
+  "persona_idle": "余额不多了，点哪都疼\n今天用得有点凶哦\n又掉钱了…我记着呢\n高峰时段，下午再跑吧\n谷时半价，现在正合适\n省着点，我陪你熬到零点\n这么晚了，喝完水就睡吧\n眼睛该休息了，我也困\n剩下的明天再做，好吗\n陪你到这里，去躺一会儿\n要不要一起发会儿呆\n我在这儿，不用急着回"
+}

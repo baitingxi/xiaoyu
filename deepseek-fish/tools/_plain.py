@@ -1,0 +1,11 @@
+import tkinter as tk
+r = tk.Tk()
+r.overrideredirect(True)
+r.configure(bg="#00AA00")
+r.geometry("300x200+400+400")
+c = tk.Canvas(r, width=300, height=200, bg="#00AA00", highlightthickness=0)
+c.pack()
+c.create_rectangle(20, 20, 280, 180, fill="#FF3300", outline="")
+r.attributes("-topmost", True)
+r.after(60000, r.destroy)
+r.mainloop()

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeepSeek 用量大屏</title>
+<style>
+  :root{
+    --bg:#060911; --card:rgba(18,26,44,.72); --line:rgba(96,165,250,.18);
+    --cyan:#38e1ff; --violet:#8b7bff; --green:#3ddc97; --warn:#ffb020; --red:#ff5c7a;
+    --text:#eaf2ff; --muted:#8ba0c0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    min-height:100vh; background:
+      radial-gradient(1200px 700px at 12% -10%, rgba(56,225,255,.14), transparent 60%),
+      radial-gradient(900px 600px at 92% 8%, rgba(139,123,255,.16), transparent 62%),
+      radial-gradient(700px 500px at 50% 120%, rgba(61,220,151,.10), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:"Segoe UI","Microsoft YaHei",system-ui,sans-serif;
+    padding:26px 30px 34px; overflow-x:hidden;
+  }
+  body::before{
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.32;
+    background-image:linear-gradient(rgba(120,170,255,.06) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(120,170,255,.06) 1px,transparent 1px);
+    background-size:52px 52px; mask-image:radial-gradient(circle at 50% 0%,#000 45%,transparent 85%);
+  }
+  .top{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:22px;position:relative;z-index:1}
+  h1{font-size:22px;font-weight:700;letter-spacing:.5px;
+     background:linear-gradient(92deg,#eaf6ff,#7fe4ff 45%,#a99bff);
+     -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--muted);font-size:12.5px;margin-top:3px}
+  .spacer{flex:1}
+
+  /* 高峰徽章 */
+  .peak{position:relative;display:flex;align-items:center;gap:10px;
+    padding:10px 16px;border-radius:14px;font-size:13.5px;font-weight:600;
+    border:1px solid var(--line);background:var(--card);backdrop-filter:blur(10px)}
+  .dot{width:10px;height:10px;border-radius:50%;position:relative}
+  .peak.on .dot{background:var(--red);box-shadow:0 0 12px var(--red)}
+  .peak.off .dot{background:var(--green);box-shadow:0 0 12px var(--green)}
+  .dot::after{content:"";position:absolute;inset:-4px;border-radius:50%;
+    border:1px solid currentColor;animation:pulse 1.8s ease-out infinite;color:inherit}
+  .peak.on{color:#ffdbe2;border-color:rgba(255,92,122,.4);
+    background:linear-gradient(180deg,rgba(255,92,122,.16),rgba(18,26,44,.75))}
+  .peak.off{color:#d8fff0;border-color:rgba(61,220,151,.35);
+    background:linear-gradient(180deg,rgba(61,220,151,.14),rgba(18,26,44,.75))}
+  @keyframes pulse{0%{transform:scale(.75);opacity:.85}70%{transform:scale(1.5);opacity:0}100%{opacity:0}}
+
+  .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative;z-index:1}
+  .card{position:relative;border-radius:18px;padding:18px 20px;overflow:hidden;
+    background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px);
+    box-shadow:0 18px 44px -28px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.05)}
+  .card::after{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;
+    background:linear-gradient(140deg,rgba(56,225,255,.10),transparent 42%,rgba(139,123,255,.10))}
+  .k{font-size:12.5px;color:var(--muted);letter-spacing:.4px;display:flex;align-items:center;gap:6px}
+  .v{font-size:34px;font-weight:700;margin:8px 0 2px;letter-spacing:.5px;
+     font-variant-numeric:tabular-nums;text-shadow:0 0 26px rgba(56,225,255,.28)}
+  .v.small{font-size:26px}
+  .u{font-size:12.5px;color:var(--muted)}
+  .tag{font-size:10.5px;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.07);margin-top:12px;overflow:hidden}
+  .bar>i{display:block;height:100%;border-radius:99px;width:0;transition:width .8s cubic-bezier(.2,.8,.2,1);
+    background:linear-gradient(90deg,var(--cyan),var(--violet));box-shadow:0 0 14px rgba(56,225,255,.6)}
+  .bar.g>i{background:linear-gradient(90deg,var(--green),var(--cyan))}
+
+  .wide{grid-column:span 2}
+  .chartbox{height:210px;margin-top:10px;position:relative}
+  canvas{width:100%;height:100%;display:block}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px}
+  .foot{margin-top:20px;display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:12.5px;
+    padding-top:14px;border-top:1px dashed rgba(120,170,255,.16)}
+  .foot b{color:var(--text);font-size:14px}
+  .live{font-size:11.5px;color:var(--muted)}
+  @media (max-width:1080px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:span 2}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div>
+    <h1>DeepSeek 用量大屏</h1>
+    <div class="sub" id="sub">正在连接本地代理…</div>
+  </div>
+  <div class="spacer"></div>
+  <div class="peak off" id="peak">
+    <span class="dot"></span><span id="peakText">检测中</span>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card">
+    <div class="k">账户余额</div>
+    <div class="v" id="bal">¥ --</div>
+    <div class="u" id="balU">等待余额接口</div>
+  </div>
+
+  <div class="card">
+    <div class="k">总充值 <span class="tag" id="rechargeTag">估算</span></div>
+    <div class="v small" id="recharge">¥ --</div>
+    <div class="u" id="rechargeU">余额 + 累计花费</div>
+  </div>
+
+  <div class="card">
+    <div class="k">今日花费</div>
+    <div class="v small" id="today">¥ --</div>
+    <div class="u" id="todayU">-- tok · 占余额 --</div>
+    <div class="bar"><i id="todayBar"></i></div>
+  </div>
+
+  <div class="card">
+    <div class="k">本月花费</div>
+    <div class="v small" id="month">¥ --</div>
+    <div class="u" id="monthU">-- tok · 占余额 --</div>
+    <div class="bar g"><i id="monthBar"></i></div>
+  </div>
+
+  <div class="card wide">
+    <div class="k">最近 14 天花费</div>
+    <div class="chartbox"><canvas id="bars"></canvas></div>
+  </div>
+
+  <div class="card wide">
+    <div class="k">模型花费占比</div>
+    <div class="chartbox" style="height:210px"><canvas id="donut"></canvas></div>
+    <div class="legend" id="legend"></div>
+  </div>
+</div>
+
+<div class="foot">
+  <div>累计花费 <b id="total">¥ --</b></div>
+  <div>其中代理记账 <b id="proxyTotal">¥ --</b></div>
+  <div>其他软件（估算） <b id="extTotal">¥ --</b></div>
+  <div>累计 tokens <b id="tokAll">--</b></div>
+  <div>调用次数 <b id="count">--</b></div>
+  <div class="live" id="live">每 5 秒自动刷新</div>
+</div>
+
+<script>
+const F = (v, d=2) => (v===null||v===undefined) ? "--" : Number(v).toFixed(d);
+const money = v => {
+  if (v===null||v===undefined) return "¥ --";
+  v = Number(v);
+  if (v === 0) return "¥0.00";
+  if (v < 0.01) return "¥" + v.toFixed(4);
+  if (v < 1) return "¥" + v.toFixed(3);
+  return "¥" + v.toFixed(2);
+};
+const tok = v => {
+  v = Number(v||0);
+  if (v >= 1e6) return (v/1e6).toFixed(2) + "M";
+  if (v >= 1e4) return (v/1e3).toFixed(1) + "k";
+  return String(v);
+};
+
+// 数字滚动
+function roll(el, to, fmt){
+  const from = Number(el.dataset.v || 0); el.dataset.v = to;
+  const t0 = performance.now(), dur = 650;
+  (function step(t){
+    const p = Math.min(1, (t - t0) / dur);
+    const e = 1 - Math.pow(1 - p, 3);
+    el.textContent = fmt(from + (to - from) * e);
+    if (p < 1) requestAnimationFrame(step);
+  })(t0);
+}
+
+function dpiCanvas(cv){
+  const r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+  cv.width = Math.max(1, Math.round(r.width * d));
+  cv.height = Math.max(1, Math.round(r.height * d));
+  const g = cv.getContext("2d");
+  g.setTransform(d,0,0,d,0,0);
+  return {g, w:r.width, h:r.height};
+}
+
+let last = null;
+function drawBars(days){
+  const cv = document.getElementById("bars");
+  const {g, w, h} = dpiCanvas(cv);
+  g.clearRect(0,0,w,h);
+  const pad = {l:8,r:8,t:14,b:22};
+  const iw = w - pad.l - pad.r, ih = h - pad.t - pad.b;
+  const max = Math.max(...days.map(d=>d.cost), 0.0001);
+  // 网格
+  g.strokeStyle = "rgba(120,170,255,.10)"; g.lineWidth = 1;
+  for (let i=0;i<=3;i++){
+    const y = pad.t + ih*i/3;
+    g.beginPath(); g.moveTo(pad.l,y); g.lineTo(w-pad.r,y); g.stroke();
+  }
+  const n = days.length, slot = iw/n, bw = Math.min(26, slot*0.52);
+  days.forEach((d,i)=>{
+    const x = pad.l + slot*i + slot/2;
+    const bh = Math.max(2, ih * (d.cost/max));
+    const y = pad.t + ih - bh;
+    const grd = g.createLinearGradient(0,y,0,pad.t+ih);
+    grd.addColorStop(0,"#6ff0ff"); grd.addColorStop(1,"rgba(139,123,255,.32)");
+    g.fillStyle = grd;
+    g.shadowColor = "rgba(56,225,255,.55)"; g.shadowBlur = 14;
+    g.beginPath();
+    const r = Math.min(6, bw/2);
+    g.moveTo(x-bw/2, pad.t+ih); g.lineTo(x-bw/2, y+r);
+    g.quadraticCurveTo(x-bw/2, y, x-bw/2+r, y);
+    g.lineTo(x+bw/2-r, y); g.quadraticCurveTo(x+bw/2, y, x+bw/2, y+r);
+    g.lineTo(x+bw/2, pad.t+ih); g.closePath(); g.fill();
+    g.shadowBlur = 0;
+    g.fillStyle = "rgba(160,190,225,.62)"; g.font = "10px 'Microsoft YaHei'";
+    g.textAlign = "center";
+    g.fillText(d.day.slice(5), x, h-6);
+  });
+}
+
+function drawDonut(models){
+  const cv = document.getElementById("donut");
+  const {g, w, h} = dpiCanvas(cv);
+  g.clearRect(0,0,w,h);
+  const cx = w/2, cy = h/2, R = Math.min(w,h)/2 - 10, r0 = R*0.62;
+  const total = models.reduce((a,m)=>a+m.cost,0) || 1;
+  const colors = ["#38e1ff","#8b7bff","#3ddc97","#ffb020","#ff5c7a"];
+  let a0 = -Math.PI/2;
+  models.forEach((m,i)=>{
+    const a1 = a0 + Math.PI*2*(m.cost/total);
+    g.beginPath(); g.arc(cx,cy,R,a0,a1); g.arc(cx,cy,r0,a1,a0,true); g.closePath();
+    g.fillStyle = colors[i%colors.length]; g.shadowColor = colors[i%colors.length];
+    g.shadowBlur = 16; g.fill(); g.shadowBlur = 0;
+    a0 = a1;
+  });
+  g.beginPath(); g.arc(cx,cy,r0-1,0,Math.PI*2);
+  g.fillStyle = "rgba(8,12,22,.9)"; g.fill();
+  g.fillStyle = "#eaf2ff"; g.textAlign="center";
+  g.font = "600 15px 'Microsoft YaHei'";
+  g.fillText("合计", cx, cy-6);
+  g.font = "600 17px 'Microsoft YaHei'";
+  g.fillStyle = "#6ff0ff";
+  g.fillText(money(total), cx, cy+16);
+  const lg = document.getElementById("legend");
+  lg.innerHTML = models.length ? models.map((m,i)=>
+    `<span><i style="background:${colors[i%colors.length]}"></i>${m.tier} · ${money(m.cost)} · ${tok(m.tokens)} tok</span>`
+  ).join("") : `<span>还没有调用记录</span>`;
+}
+
+function apply(d){
+  last = d;
+  const bal = d.balance;
+  document.getElementById("sub").textContent =
+    `本地代理 127.0.0.1:8977 · ${d.today_str} · 刷新于 ${new Date(d.ts*1000).toLocaleTimeString("zh-CN")}`;
+  if (bal === null || bal === undefined){
+    document.getElementById("bal").textContent = "¥ --";
+    document.getElementById("balU").textContent = "还没拿到余额（先在客户端发一句话）";
+  } else {
+    roll(document.getElementById("bal"), bal, v=>"¥"+v.toFixed(2));
+    document.getElementById("balU").textContent = `今日已花 ${money(d.today)}`;
+  }
+  const rc = document.getElementById("recharge");
+  rc.textContent = d.recharge === null ? "¥ --" : money(d.recharge);
+  document.getElementById("rechargeTag").textContent = d.recharge_estimated ? "估算" : "已填";
+  document.getElementById("rechargeU").textContent = d.recharge_estimated
+    ? "余额 + 累计花费（没填充值记录）" : "来自配置文件";
+
+  roll(document.getElementById("today"), d.today, money);
+  roll(document.getElementById("month"), d.month, money);
+  document.getElementById("todayU").textContent =
+    `${tok(d.today_tokens)} tok · 占余额 ${bal ? (d.today/bal*100).toFixed(2)+"%" : "--"}` +
+    (d.ext_today > 0 ? ` · 含外部 ${money(d.ext_today)}` : "");
+  document.getElementById("monthU").textContent =
+    `${tok(d.month_tokens)} tok · 占余额 ${bal ? (d.month/bal*100).toFixed(2)+"%" : "--"}` +
+    (d.ext_month > 0 ? ` · 含外部 ${money(d.ext_month)}` : "");
+  document.getElementById("todayBar").style.width =
+    (bal ? Math.min(100, d.today/bal*100) : 0) + "%";
+  document.getElementById("monthBar").style.width =
+    (bal ? Math.min(100, d.month/bal*100) : 0) + "%";
+
+  document.getElementById("total").textContent = money(d.total);
+  document.getElementById("proxyTotal").textContent = money(d.proxy_total ?? d.total);
+  document.getElementById("extTotal").textContent =
+    d.ext_total > 0 ? money(d.ext_total) : "¥ 0";
+  document.getElementById("tokAll").textContent = tok(d.total_tokens);
+  document.getElementById("count").textContent = d.count;
+
+  const pk = document.getElementById("peak");
+  pk.className = "peak " + (d.peak ? "on" : "off");
+  document.getElementById("peakText").textContent = d.peak
+    ? `高峰期 · 单价翻倍${d.next_change ? " · "+d.next_change+" 结束" : ""}`
+    : `低谷价${d.next_change ? " · "+d.next_change+" 起涨价" : " · 全天低价"}`;
+  document.getElementById("peak").title = d.peak_reason;
+
+  drawBars(d.days);
+  drawDonut(d.models);
+}
+
+async function pull(){
+  try{
+    const r = await fetch("/stats", {cache:"no-store"});
+    apply(await r.json());
+  }catch(e){
+    document.getElementById("sub").textContent = "连不上本地代理（127.0.0.1:8977）";
+  }
+}
+pull();
+setInterval(pull, 5000);
+addEventListener("resize", ()=>{ if(last){ drawBars(last.days); drawDonut(last.models); } });
+</script>
+</body>
+</html>

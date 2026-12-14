@@ -1,0 +1,3 @@
+opened=1
+still_open=1
+after_outside_click=1

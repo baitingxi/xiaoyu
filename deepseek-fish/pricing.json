@@ -1,0 +1,19 @@
+{
+  "_说明": "单位：人民币元 / 百万 tokens。来源 api-docs.deepseek.com「模型与价格」页，2026-12 核对。官方调价后改这里即可。",
+  "models": {
+    "flash": {
+      "match": ["deepseek-flash", "deepseek-v4-flash", "deepseek-chat", "deepseek-reasoner"],
+      "peak":    { "hit": 0.04, "miss": 2.0, "out": 8.0 },
+      "offpeak": { "hit": 0.02, "miss": 1.0, "out": 4.0 }
+    },
+    "v4-pro": {
+      "match": ["deepseek-v4-pro"],
+      "peak":    { "hit": 0.30, "miss": 9.0, "out": 27.0 },
+      "offpeak": { "hit": 0.15, "miss": 4.5, "out": 13.5 }
+    }
+  },
+  "peak_hours": [["09:00", "12:00"], ["14:00", "18:00"]],
+  "peak_weekdays": [0, 1, 2, 3, 4],
+  "holidays": [],
+  "_holidays_说明": "法定节假日全天按空闲价。把日期按 \"2027-01-01\" 格式加进上面数组；不填的话，工作日遇上节假日时 9-12/14-18 点会被当成高峰，金额会略微高估。"
+}
